@@ -25,6 +25,7 @@ During my earlier PhD years, I studied amortized samplers, such as GFlowNets, th
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 3 papers accepted in 2027 (3 AAAI)
 - *2026.09*: &nbsp;🎉🎉 8 papers accepted in 2026 (1 WSDM, 1 TMLR, 1 ICLR, 1 ICML, 1 CIKM, 3 NeurIPS) 
 - *2026.08*: &nbsp;🎉🎉 I started internship at NaverLabs Europe, Hosted by <a href="https://scholar.google.com/citations?user=B3-rbrcAAAAJ&hl=en">Darko Drakulic</a> and <a href="https://www.linkedin.com/in/sofiazaourar/">Sofia Michel</a>
 - *2025.12*: &nbsp;🎉🎉 5 papers accepted in 2025 (1 ICLR, 1 CVPR, 2 ICML, 1 KDD)
@@ -56,20 +57,10 @@ During my earlier PhD years, I studied amortized samplers, such as GFlowNets, th
 
 ## Preprints
 
-- **[P4] Noise-Space Reward Alignment for Few-Step Generative Models**  
+- **[P2] Noise-Space Reward Alignment for Few-Step Generative Models**  
 [[paper]](https://arxiv.org/abs/2610.21125) / [[code]](https://github.com/Shin-woocheol/NPO)  
 Woocheol Shin, **Taeyoung Yun**, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park  
 <span class="venue">**Arxiv 2026**</span>
-
-- **[P3] Decoupling Exploration and Exploitation in GFlowNets via Policy Evaluation**  
-[[paper]]() / [[code]]()  
-**Taeyoung Yun\***, Inhyuck Song\*, Jinkyoo Park, Ling Pan  
-<span class="venue">**Arxiv 2026**</span>
-
-- **[P2] Robust Exploration through Generative Replay**  
-[[paper]](https://openreview.net/forum?id=sJbMlWrd9b) / [[code]]()  
-Inhyuck Song, **Taeyoung Yun**, Jaewoo Lee, Jinkyoo Park  
-<span class="venue">**Arxiv 2026**</span> <span class="venue">**ICML 2026 RLxF Workshop**</span>
 
 - **[P1] Improving Sampling Distribution of Off-policy Training in Generative Flow Networks**  
 [[paper]](https://openreview.net/forum?id=yyMfN4EHqD) / [[code]]()  
@@ -77,6 +68,21 @@ Inhyuck Song, **Taeyoung Yun**, Jaewoo Lee, Jinkyoo Park
 <span class="venue">**Arxiv 2025**</span> 
 
 ## Conference Publications
+
+- **[C20] Decoupling Exploration and Exploitation in GFlowNets via Policy Evaluation**  
+[[paper]]() / [[code]]()  
+**Taeyoung Yun\***, Inhyuck Song\*, Jinkyoo Park, Ling Pan  
+<span class="venue">**AAAI 2027**</span>
+
+- **[C19] Robust Exploration through Generative Replay**  
+[[paper]](https://openreview.net/forum?id=sJbMlWrd9b) / [[code]]()  
+Inhyuck Song, **Taeyoung Yun**, Jaewoo Lee, Jinkyoo Park  
+<span class="venue">**AAAI 2027**</span> <span class="venue">**ICML 2026 RLxF Workshop**</span>
+
+- **[C18] Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance**  
+[[paper]]() / [[code]]()  
+Jiwon Jeong\*, Kyuil Sim\*, Hyeongyu Kang\*, Donghee Han, Jaewoo Lee, **Taeyoung Yun**, Mun Yong Yi, Jinkyoo Park  
+<span class="venue">**AAAI 2027**</span>
 
 - **[C17] Posterior Inference in Latent Space for Scalable Constrained Black-box Optimization**  
 [[paper]](https://arxiv.org/abs/2507.00480) / [[code]](https://github.com/umkiyoung/CiBO)  
