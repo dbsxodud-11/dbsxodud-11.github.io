@@ -46,7 +46,7 @@ During my earlier PhD years, I studied amortized samplers, such as GFlowNets, th
 
 # 💻 Internships
 <!-- - *2019.05 - 2020.02*, [Lorem](https://github.com/), China. -->
-- *2026.08 - 2026.11*, Research Intern at NaverLabs Europe, hosted by <a href="https://scholar.google.com/citations?user=B3-rbrcAAAAJ&hl=en">Darko Drakulic</a> and <a href="https://www.linkedin.com/in/sofiazaourar/">Sofia Michel</a>
+- *2026.08 - 2026.10*, Research Intern at NaverLabs Europe, hosted by <a href="https://scholar.google.com/citations?user=B3-rbrcAAAAJ&hl=en">Darko Drakulic</a> and <a href="https://www.linkedin.com/in/sofiazaourar/">Sofia Michel</a>
 - *2025.06 - 2025.11*, Research Intern at Mila, hosted by <a href="https://yoshuabengio.org/">Yoshua Bengio</a>
 - *2024.09 - 2025.03*, Visiting Intern at HKUST, hosted by <a href="https://ling-pan.github.io/">Ling Pan</a>
 - *2021.03 - 2021.08*, Research Intern at Kakao Recommendation Team
